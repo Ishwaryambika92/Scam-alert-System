@@ -1,0 +1,437 @@
+/*==========================
+ GOOGLE FONT
+==========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#222;
+    overflow-x:hidden;
+}
+
+
+
+
+/*==========================
+ NAVBAR
+==========================*/
+
+header{
+
+    width:100%;
+
+    background:#111;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:1000;
+
+    box-shadow:0 3px 15px rgba(0,0,0,.2);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+}
+
+.logo h2{
+
+    color:white;
+
+    letter-spacing:1px;
+
+}
+
+.logo p{
+
+    color:#bbb;
+
+    font-size:13px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:28px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#ff3b3b;
+
+}
+
+.active{
+
+    color:#ff3b3b;
+
+}
+
+/*==========================
+ HERO SECTION
+==========================*/
+
+.hero{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:120px 8% 80px;
+
+    background:white;
+
+}
+
+.hero-left{
+
+    width:50%;
+
+}
+
+.hero-left h1{
+
+    font-size:58px;
+
+    line-height:75px;
+
+    color:#111;
+
+}
+
+.hero-left span{
+
+    color:#e53935;
+
+}
+
+.hero-left p{
+
+    margin-top:25px;
+
+    font-size:18px;
+
+    line-height:32px;
+
+    color:#555;
+
+}
+
+/*==========================
+ BUTTONS
+==========================*/
+
+.hero-buttons{
+
+    margin-top:40px;
+
+}
+
+.btn-red{
+
+    background:#e53935;
+
+    color:white;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    margin-right:15px;
+
+    display:inline-block;
+
+    transition:.3s;
+
+}
+
+.btn-dark{
+
+    background:#111;
+
+    color:white;
+
+    padding:15px 35px;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    margin-right:15px;
+
+    display:inline-block;
+
+    transition:.3s;
+
+}
+
+.btn-red:hover{
+
+    background:#b71c1c;
+
+}
+
+.btn-dark:hover{
+
+    background:#333;
+
+}
+
+/*==========================
+ HERO IMAGE
+==========================*/
+
+.hero-right{
+
+    width:45%;
+
+    text-align:center;
+
+}
+
+.hero-right img{
+
+    width:95%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==========================
+ HOW WE HELP
+==========================*/
+
+.services{
+    width:100%;
+    padding:80px 8%;
+    background:#f8f8f8;
+}
+
+.services h2{
+    text-align:center;
+    font-size:40px;
+    color:#111;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:80px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#e53935;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+    line-height:28px;
+}
+
+/*==========================
+ LATEST SCAMS
+==========================*/
+
+.latest{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.latest h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.latest-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.latest-card{
+    background:#111;
+    color:#fff;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.latest-card:hover{
+    transform:translateY(-10px);
+}
+
+.latest-card h3{
+    color:#ff4d4d;
+    margin-bottom:15px;
+}
+
+.latest-card p{
+    margin-bottom:20px;
+    color:#ddd;
+}
+
+.latest-card span{
+    display:inline-block;
+    background:#e53935;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/*==========================
+ STATISTICS
+==========================*/
+
+.stats{
+    padding:80px 8%;
+    background:#e53935;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.box h1{
+    font-size:50px;
+    color:#e53935;
+}
+
+.box p{
+    margin-top:10px;
+    color:#555;
+}
+
+/*==========================
+ SAFETY TIPS
+==========================*/
+
+.tips{
+    padding:80px 8%;
+    background:#f8f8f8;
+}
+
+.tips h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.tips-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.tip{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    font-size:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.tip:hover{
+    transform:translateY(-8px);
+}
+
+.tip i{
+    color:#e53935;
+    margin-right:10px;
+}
